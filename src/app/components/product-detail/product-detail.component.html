@@ -1,0 +1,41 @@
+<div class="product-detail-overlay" *ngIf="product">
+  <div class="product-detail-container">
+    <button class="close-btn" (click)="onClose()">×</button>
+    
+    <div class="product-detail">
+      <div class="product-image">
+        <img [src]="product.imageUrl" [alt]="product.name">
+      </div>
+      
+      <div class="product-info">
+        <h1 class="product-name">{{ product.name }}</h1>
+        <p class="product-code">Product Code: {{ product.code }}</p>
+        
+        <div class="price-section">
+          <span class="price">${{ product.price.toFixed(2) }}</span>
+        </div>
+        
+        <div class="description">
+          <h3>Description</h3>
+          <p>{{ product.description }}</p>
+        </div>
+        
+        <div class="specifications" *ngIf="product.specifications && product.specifications.length > 0">
+          <h3>Specifications</h3>
+          <div class="specs-grid">
+            <div class="spec-item" *ngFor="let spec of product.specifications">
+              <span class="spec-key">{{ spec.key }}:</span>
+              <span class="spec-value">{{ spec.value }}</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="actions">
+          <button (click)="onContact()" class="btn btn-contact">
+            <i class="fab fa-whatsapp"></i> Contact/Order via WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
