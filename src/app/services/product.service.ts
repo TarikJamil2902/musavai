@@ -13,7 +13,7 @@ export class ProductService {
       name: 'High-Quality T-Shirt',
       description: 'Premium quality cotton t-shirt for all-day comfort.',
       price: 29.99,
-      imageUrl: 'https://via.placeholder.com/300x300?text=T-Shirt',
+      imageUrl: 'assets/images/1.webp',
       specifications: [
         { key: 'Material', value: '100% Cotton' },
         { key: 'Color', value: 'White' },
@@ -26,7 +26,7 @@ export class ProductService {
       name: 'Wireless Earbuds',
       description: 'Crystal clear sound with noise cancellation technology.',
       price: 89.99,
-      imageUrl: 'https://via.placeholder.com/300x300?text=Earbuds',
+      imageUrl: 'assets/images/2.webp',
       specifications: [
         { key: 'Battery Life', value: '24 hours' },
         { key: 'Connectivity', value: 'Bluetooth 5.0' },
@@ -39,7 +39,7 @@ export class ProductService {
       name: 'Smart Watch',
       description: 'Track your fitness and stay connected on the go.',
       price: 199.99,
-      imageUrl: 'https://via.placeholder.com/300x300?text=Smart+Watch',
+      imageUrl: 'assets/images/1.webp',
       specifications: [
         { key: 'Display', value: '1.4\" AMOLED' },
         { key: 'Battery Life', value: '7 days' },
